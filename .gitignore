@@ -1,0 +1,19 @@
+# virtual muhit
+.venv/
+venv/
+env/
+
+# Python keshi
+__pycache__/
+*.pyc
+
+# maxfiy ma'lumotlar
+.env
+config.py
+
+# baza va boshqalar
+*.db
+*.sqlite3
+.idea/
+.vscode/
+.DS_Store
